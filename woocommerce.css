@@ -1,0 +1,175 @@
+/* تنسيق ترقيم الصفحات ووكومرس */
+.woocommerce-pagination {
+    margin-top: 50px;
+    text-align: center; 
+}
+
+.woocommerce-pagination ul {
+    border: none !important;
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+}
+
+.woocommerce-pagination ul li {
+    border: none !important;
+    list-style: none;
+}
+.woocommerce-pagination ul li a, 
+.woocommerce-pagination ul li span {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f2f2f2;
+    border-radius: 50%; 
+    line-height: 40px;
+    text-align: center;
+    color: #111111;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.woocommerce-pagination ul li span.current,
+.woocommerce-pagination ul li a:hover {
+    background: #111111;
+    border-color: #111111;
+    color: #ffffff !important;
+}
+/* القاعدة العامة */
+.custom-wc-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    min-width: 300px;
+    max-width: 420px;
+    z-index: 99999;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 12px;
+    transform: translateY(-10px);
+    opacity: 0;
+    transition: transform .25s ease, opacity .25s ease;
+    display: flex;
+    align-items: stretch;
+    background: #f9f9f9; /* خلفية افتراضية فاتحة */
+    color: #333;
+}
+
+/* عند الظهور */
+.custom-wc-toast.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* المحتوى الداخلي */
+.custom-wc-toast .toast-inner {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px 14px;
+    gap: 12px;
+}
+
+/* الأيقونة */
+.custom-wc-toast .toast-icon {
+    font-size: 20px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* النص */
+.custom-wc-toast .toast-body {
+    flex: 1 1 auto;
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+/* زر الإغلاق */
+.custom-wc-toast .toast-close {
+    background: transparent;
+    border: none;
+    color: #666;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* الأنواع المختلفة (Light theme) */
+.custom-wc-toast.toast-success {
+    background: linear-gradient(90deg,#e1e1e1,#ececec);
+    color: #000000;
+}
+.custom-wc-toast.toast-success .toast-icon {
+    color: #00da0b;
+    background: #d0e8d0;
+}
+
+.custom-wc-toast.toast-danger {
+    background: linear-gradient(90deg,#f5e1e1,#f9ecec);
+    color: #000000;
+}
+.custom-wc-toast.toast-danger .toast-icon {
+    color: red;
+    background: #f2d0d0;
+}
+
+.custom-wc-toast.toast-info {
+    background: linear-gradient(90deg,#e1f0f5,#ecf7fa);
+    color: #000000;
+}
+.custom-wc-toast.toast-info .toast-icon {
+    color: #1565c0;
+    background: #cfe4f5;
+}
+
+/* FORCE WooCommerce inputs to match checkout style */
+.woocommerce-checkout .form-row input,
+.woocommerce-checkout .form-row select,
+.woocommerce-checkout .form-row textarea {
+	height: 50px !important;
+	width: 100% !important;
+	border: 1px solid #e1e1e1 !important;
+	border-radius: 2px !important;
+	font-size: 14px !important;
+	padding: 0 20px !important;
+	color: #666666 !important;
+	box-shadow: none !important;
+	background: #fff !important;
+}
+
+/* Placeholder */
+.woocommerce-checkout input::placeholder,
+.woocommerce-checkout textarea::placeholder {
+	color: #666666 !important;
+}
+.woocommerce-checkout .form-row label {
+	font-size: 14px !important;
+	font-weight: 500 !important;
+	color: #444444 !important;
+	margin-bottom: 10px !important;
+	display: block !important;
+}
+.woocommerce-checkout .form-row {
+	margin-bottom: 0 !important;
+}
+
+.woocommerce-checkout .woocommerce-input-wrapper {
+	width: 100% !important;
+}
+.woocommerce-checkout select {
+	appearance: none !important;
+	-webkit-appearance: none !important;
+	background-image: none !important;
+}
+
+
+
